@@ -1,0 +1,19 @@
+body {
+  font-family: Arial;
+  text-align: center;
+}
+
+.navbar {
+  background: #333;
+  padding: 10px;
+}
+
+.navbar a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  color: yellow;
+}
